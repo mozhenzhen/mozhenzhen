@@ -49,11 +49,13 @@
 
 ## Core Capabilities
 
-| Capability | What it solves | Live coverage | Online entry |
+[Daily data tables](https://github.com/mozhenzhen/ai-pricing-and-free-quota/tree/main/data)
+
+| Capability | What it solves | Snapshot · 2026-12-23 | Online entry |
 | --- | --- | --- | --- |
 | **Model verification** | Verify before you buy whether a third-party API relay provider is genuine: multi-round independent sampling compared against official reference baselines, with conclusions clearly separating "Identity Matched", "Identity Mismatched", and "Inconclusive", plus a hands-on "Draw a Pelican" capability test | `1,300+` public model profiles · `10,900+` API relay provider profiles | [Verify online](https://mozhenzhen.com/en/verify) · [Draw a Pelican](https://mozhenzhen.com/en/pelican) |
-| **Cross-provider price comparison** | Compare API relay providers' actual unit prices, the official-price multiple of personal AI coding plans after 95% cache conversion, and official subscription price gaps across regions and store channels worldwide | `141` plans on sale · `1,900+` official subscription regional prices (`26` products / `163` countries and regions) | [Plan comparison](https://mozhenzhen.com/en/plans) · [Official subscription comparison](https://mozhenzhen.com/en/ai-accounts/official-prices) |
-| **Free quotas and startup resources** | Continuously verify official free quotas from major vendors, active community free relays, no-equity AI and cloud compute startup support packages, and index open-source and commercial AI software | `124` official free quotas · `102` free relays · `30` startup cloud credits · `6,900+` AI software | [Daily AI Freebies](https://mozhenzhen.com/en/wool) · [AI Startup support](https://mozhenzhen.com/en/startup) · [AI software library](https://mozhenzhen.com/en/software) |
+| **Cross-provider price comparison** | Compare API relay providers' actual unit prices, the official-price multiple of personal AI coding plans after 95% cache conversion, and official subscription price gaps across regions and store channels worldwide | `143` plans on sale · `1,900+` official subscription regional prices (`26` products / `162` countries and regions) | [Plan comparison](https://mozhenzhen.com/en/plans) · [Official subscription comparison](https://mozhenzhen.com/en/ai-accounts/official-prices) |
+| **Free quotas and startup resources** | Continuously verify official free quotas from major vendors, active community free relays, no-equity AI and cloud compute startup support packages, and index open-source and commercial AI software | `124` official free quotas · `103` free relays · `30` startup cloud credits · `6,900+` AI software | [Daily AI Freebies](https://mozhenzhen.com/en/wool) · [AI Startup support](https://mozhenzhen.com/en/startup) · [AI software library](https://mozhenzhen.com/en/software) |
 | **Developer open APIs** | Let chat AI, coding assistants, and terminal scripts read live public data directly with no registration, no login, and no API key; supports MCP, a general-purpose Skill, and plain-text `.md` | `22` keyless read-only MCP tools (`15` core review & pricing + `7` AI startup resources) | [AI Assistant integration](https://mozhenzhen.com/en/ai-assistant) |
 
 ---
@@ -73,7 +75,7 @@
 
 | Project / Endpoint | Positioning and core content | Form and update frequency |
 | --- | --- | --- |
-| **[`mozhenzhen/ai-pricing-and-free-quota`](https://github.com/mozhenzhen/ai-pricing-and-free-quota)** | Public data tables synced automatically every day, covering `141` coding plans on sale, `124` official free quotas, `102` free relays, `30` no-equity startup cloud credits, `1,900+` official subscription regional prices, and verification statistics | Python · Daily scheduled sync |
+| **[`mozhenzhen/ai-pricing-and-free-quota`](https://github.com/mozhenzhen/ai-pricing-and-free-quota)** | [Daily data tables](https://github.com/mozhenzhen/ai-pricing-and-free-quota/tree/main/data) | Python · Daily scheduled sync |
 | **[`mozhenzhen/mozhenzhen-skill`](https://github.com/mozhenzhen/mozhenzhen-skill)** | Full documentation for the official general-purpose Agent Skill (`SKILL.md`) and `22` keyless read-only MCP tools, compatible with Claude Code, Cursor, Codex, and other clients | Agent Skill · MCP guide |
 | **[`mozhenzhen/mozhenzhen-cli`](https://github.com/mozhenzhen/mozhenzhen-cli)** | Lightweight zero-dependency command-line verification tool to check API relay providers and model authenticity right in the terminal, with support for reading local development configuration | Node.js >= 18 · CLI |
 | **[`https://mozhenzhen.com/api/mzz/mcp`](https://mozhenzhen.com/en/ai-assistant)** | Remote read-only Streamable HTTP MCP service endpoint, no login and no API key required, letting AI assistants call `22` live public query tools on demand | Streamable HTTP · Real-time |

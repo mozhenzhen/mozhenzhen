@@ -49,11 +49,13 @@
 
 ## 핵심 기능
 
-| 기능 영역 | 해결하는 문제 | 실시간 커버리지 규모 | 온라인 바로가기 |
+[매일 갱신되는 데이터 표](https://github.com/mozhenzhen/ai-pricing-and-free-quota/tree/main/data)
+
+| 기능 영역 | 해결하는 문제 | 집계 기준일 · 2026-12-23 | 온라인 바로가기 |
 | --- | --- | --- | --- |
 | **모델 검증** | 구매 전 서드파티 API 중계 제공업체의 진위 여부 검증: 공식 기준 샘플을 바탕으로 다중 라운드 독립 샘플링 비교를 수행하며, 결론은 「신원 일치」, 「신원 불일치」, 「판단 불가」로 명확히 구분하고 「펠리컨 그리기」 직관적 성능 실측 제공 | `1,300+` 공개 모델 프로필 · `10,900+` 중계 제공업체 프로필 | [온라인 검증](https://mozhenzhen.com/ko/verify) · [펠리컨 그리기](https://mozhenzhen.com/ko/pelican) |
-| **전 채널 가격 비교** | 중계 제공업체 실결제 단가, 개인용 AI 코딩 플랜 95% 캐시 환산 공식 가격 대비 배수, 글로벌 공식 구독의 각 지역 및 스토어 채널별 가격 차이 횡단 비교 | `141`개 판매 중 플랜 · `1,900+`개 공식 구독 지역 가격(`26`개 제품 / `163`개 국가 및 지역) | [플랜 비교](https://mozhenzhen.com/ko/plans) · [공식 구독 비교](https://mozhenzhen.com/ko/ai-accounts/official-prices) |
-| **무료 할당량 및 창업 지원** | 주요 제공사의 공식 무료 할당량, 활성 커뮤니티 무료 중계소, 지분 미요구 AI 및 클라우드 컴퓨팅 창업 지원 패키지를 지속적으로 실사 검증하며, 오픈소스 및 상용 AI 소프트웨어 색인 수록 | `124`개 공식 무료 할당량 · `102`개 무료 중계소 · `30`개 창업 클라우드 크레딧 · `6,900+` AI 소프트웨어 | [일일 무료 혜택](https://mozhenzhen.com/ko/wool) · [AI 창업 지원](https://mozhenzhen.com/ko/startup) · [AI 소프트웨어 라이브러리](https://mozhenzhen.com/ko/software) |
+| **전 채널 가격 비교** | 중계 제공업체 실결제 단가, 개인용 AI 코딩 플랜 95% 캐시 환산 공식 가격 대비 배수, 글로벌 공식 구독의 각 지역 및 스토어 채널별 가격 차이 횡단 비교 | `143`개 판매 중 플랜 · `1,900+`개 공식 구독 지역 가격(`26`개 제품 / `162`개 국가 및 지역) | [플랜 비교](https://mozhenzhen.com/ko/plans) · [공식 구독 비교](https://mozhenzhen.com/ko/ai-accounts/official-prices) |
+| **무료 할당량 및 창업 지원** | 주요 제공사의 공식 무료 할당량, 활성 커뮤니티 무료 중계소, 지분 미요구 AI 및 클라우드 컴퓨팅 창업 지원 패키지를 지속적으로 실사 검증하며, 오픈소스 및 상용 AI 소프트웨어 색인 수록 | `124`개 공식 무료 할당량 · `103`개 무료 중계소 · `30`개 창업 클라우드 크레딧 · `6,900+` AI 소프트웨어 | [일일 무료 혜택](https://mozhenzhen.com/ko/wool) · [AI 창업 지원](https://mozhenzhen.com/ko/startup) · [AI 소프트웨어 라이브러리](https://mozhenzhen.com/ko/software) |
 | **개발자 오픈 인터페이스** | 채팅 AI, 코딩 어시스턴트 및 터미널 스크립트가 회원가입, 로그인, API Key 없이 실시간 공개 데이터를 직접 조회할 수 있도록 지원하며, MCP, 범용 Skill 및 순수 텍스트 `.md` 지원 | `22`개 키 없는 읽기 전용 MCP 도구(`15`개 핵심 평가·비교 + `7`개 AI 창업 지원 리소스) | [AI 어시스턴트 연동](https://mozhenzhen.com/ko/ai-assistant) |
 
 ---
@@ -73,7 +75,7 @@
 
 | 프로젝트 / 엔드포인트 | 포지셔닝 및 핵심 내용 | 형태 및 업데이트 주기 |
 | --- | --- | --- |
-| **[`mozhenzhen/ai-pricing-and-free-quota`](https://github.com/mozhenzhen/ai-pricing-and-free-quota)** | 매일 자동 동기화되는 공개 데이터 테이블로, `141`개 판매 중 코딩 플랜, `124`개 공식 무료 할당량, `102`개 무료 중계소, `30`개 지분 미요구 창업 클라우드 크레딧, `1,900+`개 공식 구독 지역 가격 및 검증 통계 포함 | Python · 매일 정기 동기화 |
+| **[`mozhenzhen/ai-pricing-and-free-quota`](https://github.com/mozhenzhen/ai-pricing-and-free-quota)** | [매일 갱신되는 데이터 표](https://github.com/mozhenzhen/ai-pricing-and-free-quota/tree/main/data) | Python · 매일 정기 동기화 |
 | **[`mozhenzhen/mozhenzhen-skill`](https://github.com/mozhenzhen/mozhenzhen-skill)** | 공식 범용 Agent Skill(`SKILL.md`) 및 `22`개 키 없는 읽기 전용 MCP 도구 전체 안내서, Claude Code, Cursor, Codex 등 클라이언트 호환 | Agent Skill · MCP 가이드 |
 | **[`mozhenzhen/mozhenzhen-cli`](https://github.com/mozhenzhen/mozhenzhen-cli)** | 경량 무의존성 커맨드라인 검증 도구로, 터미널에서 중계 제공업체와 모델 진위 여부를 직접 확인하며 로컬 개발 설정 읽기 지원 | Node.js >= 18 · CLI |
 | **[`https://mozhenzhen.com/api/mzz/mcp`](https://mozhenzhen.com/ko/ai-assistant)** | 원격 읽기 전용 Streamable HTTP MCP 서비스 엔드포인트, 로그인 및 API Key 없이 AI 어시스턴트가 `22`개 실시간 공개 조회 도구를 필요에 따라 호출 가능 | Streamable HTTP · 실시간 |

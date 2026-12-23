@@ -49,11 +49,13 @@
 
 ## 核心能力
 
-| 能力板塊 | 解決什麼問題 | 即時覆蓋規模 | 線上入口 |
+[每日更新的資料表](https://github.com/mozhenzhen/ai-pricing-and-free-quota/tree/main/data)
+
+| 能力板塊 | 解決什麼問題 | 資料快照 · 2026-12-23 | 線上入口 |
 | --- | --- | --- | --- |
 | **模型驗真** | 買前驗證第三方 API 中轉服務商是否貨真價實：基於官方基準樣本執行多輪獨立取樣比對，結論明確區分「身分一致」「身分不符」與「無法判斷」，並附「畫隻鵜鶘」直觀能力實測 | `1,300+` 公開模型檔案 · `10,900+` 中轉服務商檔案 | [線上驗真](https://mozhenzhen.com/zh-hant/verify) · [畫隻鵜鶘](https://mozhenzhen.com/zh-hant/pelican) |
-| **全通路比價** | 橫向對比中轉服務商實付單價、個人 AI 程式設計方案 95% 快取折算官價倍數，以及全球官方訂閱各地區和商店通路價差 | `141` 款在售方案 · `1,900+` 條官方訂閱地區價（`26` 款產品 / `163` 個國家及地區） | [方案比價](https://mozhenzhen.com/zh-hant/plans) · [官方訂閱比價](https://mozhenzhen.com/zh-hant/ai-accounts/official-prices) |
-| **免費額度與創業資源** | 持續實核主流廠商官方免費額度、活躍社群公益站、無股權 AI 與雲端算力創業扶持包，並收錄開源與商業 AI 軟體索引 | `124` 項官方免費額度 · `102` 個公益站 · `30` 項創業雲額度 · `6,900+` AI 軟體 | [每日領羊毛](https://mozhenzhen.com/zh-hant/wool) · [AI 創業扶持](https://mozhenzhen.com/zh-hant/startup) · [AI 軟體庫](https://mozhenzhen.com/zh-hant/software) |
+| **全通路比價** | 橫向對比中轉服務商實付單價、個人 AI 程式設計方案 95% 快取折算官價倍數，以及全球官方訂閱各地區和商店通路價差 | `143` 款在售方案 · `1,900+` 條官方訂閱地區價（`26` 款產品 / `162` 個國家及地區） | [方案比價](https://mozhenzhen.com/zh-hant/plans) · [官方訂閱比價](https://mozhenzhen.com/zh-hant/ai-accounts/official-prices) |
+| **免費額度與創業資源** | 持續實核主流廠商官方免費額度、活躍社群公益站、無股權 AI 與雲端算力創業扶持包，並收錄開源與商業 AI 軟體索引 | `124` 項官方免費額度 · `103` 個公益站 · `30` 項創業雲額度 · `6,900+` AI 軟體 | [每日領羊毛](https://mozhenzhen.com/zh-hant/wool) · [AI 創業扶持](https://mozhenzhen.com/zh-hant/startup) · [AI 軟體庫](https://mozhenzhen.com/zh-hant/software) |
 | **開發者開放介面** | 讓聊天 AI、程式設計助手與終端機腳本免註冊、免登入、免 API Key 直接讀取即時公開資料，支援 MCP、通用 Skill 與純文字 `.md` | `22` 項免金鑰唯讀 MCP 工具（`15` 項核心評測比價 + `7` 項 AI 創業資源） | [AI 助手接入](https://mozhenzhen.com/zh-hant/ai-assistant) |
 
 ---
@@ -73,7 +75,7 @@
 
 | 專案 / 端點 | 定位與核心內容 | 形態與更新頻率 |
 | --- | --- | --- |
-| **[`mozhenzhen/ai-pricing-and-free-quota`](https://github.com/mozhenzhen/ai-pricing-and-free-quota)** | 每日自動同步的公開資料表，包含 `141` 款在售程式設計方案、`124` 項官方免費額度、`102` 個公益站、`30` 項無股權創業雲額度、`1,900+` 條官方訂閱地區價及驗真統計 | Python · 每日定時同步 |
+| **[`mozhenzhen/ai-pricing-and-free-quota`](https://github.com/mozhenzhen/ai-pricing-and-free-quota)** | [每日更新的資料表](https://github.com/mozhenzhen/ai-pricing-and-free-quota/tree/main/data) | Python · 每日定時同步 |
 | **[`mozhenzhen/mozhenzhen-skill`](https://github.com/mozhenzhen/mozhenzhen-skill)** | 官方通用 Agent Skill（`SKILL.md`）與 `22` 項免金鑰唯讀 MCP 工具完整說明，適配 Claude Code、Cursor、Codex 等客戶端 | Agent Skill · MCP 指南 |
 | **[`mozhenzhen/mozhenzhen-cli`](https://github.com/mozhenzhen/mozhenzhen-cli)** | 輕量零依賴命令列驗真工具，直接在終端機核查中轉服務商與模型真假，支援讀取本機開發設定 | Node.js >= 18 · CLI |
 | **[`https://mozhenzhen.com/api/mzz/mcp`](https://mozhenzhen.com/zh-hant/ai-assistant)** | 遠端唯讀 Streamable HTTP MCP 服務端點，免登入、免 API Key，支援 AI 助手按需呼叫 `22` 項即時公開查詢工具 | Streamable HTTP · 即時 |

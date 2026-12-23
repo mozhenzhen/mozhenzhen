@@ -49,11 +49,13 @@
 
 ## 核心能力
 
-| 能力板块 | 解决什么问题 | 实时覆盖规模 | 在线入口 |
+[每日更新的数据表](https://github.com/mozhenzhen/ai-pricing-and-free-quota/tree/main/data)
+
+| 能力板块 | 解决什么问题 | 数据快照 · 2026-12-23 | 在线入口 |
 | --- | --- | --- | --- |
 | **模型验真** | 买前验证第三方 API 中转服务商是否货真价实：基于官方基准样本执行多轮独立采样比对，结论明确区分「身份一致」「身份不符」与「无法判断」，并附「画只鹈鹕」直观能力实测 | `1,300+` 公开模型档案 · `10,900+` 中转服务商档案 | [在线验真](https://mozhenzhen.com/verify) · [画只鹈鹕](https://mozhenzhen.com/pelican) |
-| **全渠道比价** | 横向对比中转服务商实付单价、个人 AI 编程套餐 95% 缓存折算官价倍数，以及全球官方订阅各地区和商店渠道价差 | `141` 款在售套餐 · `1,900+` 条官方订阅地区价（`26` 款产品 / `163` 个国家及地区） | [套餐比价](https://mozhenzhen.com/plans) · [官方订阅比价](https://mozhenzhen.com/ai-accounts/official-prices) |
-| **免费额度与创业资源** | 持续实核主流厂商官方免费额度、活跃社区公益站、无股权 AI 与云算力创业扶持包，并收录开源与商业 AI 软件索引 | `124` 项官方免费额度 · `102` 个公益站 · `30` 项创业云额度 · `6,900+` AI 软件 | [每日领羊毛](https://mozhenzhen.com/wool) · [AI 创业扶持](https://mozhenzhen.com/startup) · [AI 软件库](https://mozhenzhen.com/software) |
+| **全渠道比价** | 横向对比中转服务商实付单价、个人 AI 编程套餐 95% 缓存折算官价倍数，以及全球官方订阅各地区和商店渠道价差 | `143` 款在售套餐 · `1,900+` 条官方订阅地区价（`26` 款产品 / `162` 个国家及地区） | [套餐比价](https://mozhenzhen.com/plans) · [官方订阅比价](https://mozhenzhen.com/ai-accounts/official-prices) |
+| **免费额度与创业资源** | 持续实核主流厂商官方免费额度、活跃社区公益站、无股权 AI 与云算力创业扶持包，并收录开源与商业 AI 软件索引 | `124` 项官方免费额度 · `103` 个公益站 · `30` 项创业云额度 · `6,900+` AI 软件 | [每日领羊毛](https://mozhenzhen.com/wool) · [AI 创业扶持](https://mozhenzhen.com/startup) · [AI 软件库](https://mozhenzhen.com/software) |
 | **开发者开放接口** | 让聊天 AI、编程助手与终端脚本免注册、免登录、免 API Key 直接读取实时公开数据，支持 MCP、通用 Skill 与纯文本 `.md` | `22` 项免密钥只读 MCP 工具（`15` 项核心评测比价 + `7` 项 AI 创业资源） | [AI 助手接入](https://mozhenzhen.com/ai-assistant) |
 
 ---
@@ -73,7 +75,7 @@
 
 | 项目 / 端点 | 定位与核心内容 | 形态与更新频率 |
 | --- | --- | --- |
-| **[`mozhenzhen/ai-pricing-and-free-quota`](https://github.com/mozhenzhen/ai-pricing-and-free-quota)** | 每日自动同步的公开数据表，包含 `141` 款在售编程套餐、`124` 项官方免费额度、`102` 个公益站、`30` 项无股权创业云额度、`1,900+` 条官方订阅地区价及验真统计 | Python · 每日定时同步 |
+| **[`mozhenzhen/ai-pricing-and-free-quota`](https://github.com/mozhenzhen/ai-pricing-and-free-quota)** | [每日更新的数据表](https://github.com/mozhenzhen/ai-pricing-and-free-quota/tree/main/data) | Python · 每日定时同步 |
 | **[`mozhenzhen/mozhenzhen-skill`](https://github.com/mozhenzhen/mozhenzhen-skill)** | 官方通用 Agent Skill（`SKILL.md`）与 `22` 项免密钥只读 MCP 工具完整说明，适配 Claude Code、Cursor、Codex 等客户端 | Agent Skill · MCP 指南 |
 | **[`mozhenzhen/mozhenzhen-cli`](https://github.com/mozhenzhen/mozhenzhen-cli)** | 轻量零依赖命令行验真工具，直接在终端核查中转服务商与模型真假，支持读取本地开发配置 | Node.js >= 18 · CLI |
 | **[`https://mozhenzhen.com/api/mzz/mcp`](https://mozhenzhen.com/ai-assistant)** | 远程只读 Streamable HTTP MCP 服务端点，免登录、免 API Key，支持 AI 助手按需调用 `22` 项实时公开查询工具 | Streamable HTTP · 实时 |

@@ -49,11 +49,13 @@
 
 ## 主な機能
 
-| 機能カテゴリ | 解決する課題 | リアルタイムカバー規模 | オンライン入口 |
+[毎日更新のデータ表](https://github.com/mozhenzhen/ai-pricing-and-free-quota/tree/main/data)
+
+| 機能カテゴリ | 解決する課題 | 集計時点 · 2026-12-23 | オンライン入口 |
 | --- | --- | --- | --- |
 | **モデル検証** | 購入前にサードパーティAPIプロバイダーが本物かどうかを検証します。公式リファレンスサンプルに基づく複数回の独立サンプリング比較を実施し、結論は「ID一致」「ID不一致」「判定不能」に明確に分類され、「ペリカンを描く」による直感的な能力実測も付記されます | `1,300+` 公開モデルプロファイル · `10,900+` APIプロバイダープロファイル | [オンライン検証](https://mozhenzhen.com/ja/verify) · [ペリカンを描く](https://mozhenzhen.com/ja/pelican) |
-| **全チャネル価格比較** | APIプロバイダーの実質支払単価、個人向けAIコーディングプランのキャッシュ95%換算における公式価格倍率、およびグローバル公式サブスクの各地域・ストアチャネル間の価格差を横断比較します | `141` 販売中プラン · `1,900+` 公式サブスク地域別価格（`26` 製品 / `163` 国・地域） | [プラン比較](https://mozhenzhen.com/ja/plans) · [公式サブスク比較](https://mozhenzhen.com/ja/ai-accounts/official-prices) |
-| **無料枠・起業リソース** | 主要ベンダーの公式無料枠、アクティブなコミュニティ無料リレー、エクイティ不要のAI・クラウド計算リソース起業支援パッケージを継続的に実地確認し、オープンソースおよび商用AIソフトのインデックスを収録しています | `124` 公式無料枠 · `102` 無料リレー · `30` 起業向けクラウド枠 · `6,900+` AIソフト | [毎日の無料特典](https://mozhenzhen.com/ja/wool) · [AI起業支援](https://mozhenzhen.com/ja/startup) · [AIソフトライブラリ](https://mozhenzhen.com/ja/software) |
+| **全チャネル価格比較** | APIプロバイダーの実質支払単価、個人向けAIコーディングプランのキャッシュ95%換算における公式価格倍率、およびグローバル公式サブスクの各地域・ストアチャネル間の価格差を横断比較します | `143` 販売中プラン · `1,900+` 公式サブスク地域別価格（`26` 製品 / `162` 国・地域） | [プラン比較](https://mozhenzhen.com/ja/plans) · [公式サブスク比較](https://mozhenzhen.com/ja/ai-accounts/official-prices) |
+| **無料枠・起業リソース** | 主要ベンダーの公式無料枠、アクティブなコミュニティ無料リレー、エクイティ不要のAI・クラウド計算リソース起業支援パッケージを継続的に実地確認し、オープンソースおよび商用AIソフトのインデックスを収録しています | `124` 公式無料枠 · `103` 無料リレー · `30` 起業向けクラウド枠 · `6,900+` AIソフト | [毎日の無料特典](https://mozhenzhen.com/ja/wool) · [AI起業支援](https://mozhenzhen.com/ja/startup) · [AIソフトライブラリ](https://mozhenzhen.com/ja/software) |
 | **開発者向けオープンインターフェース** | チャットAI、コーディングアシスタント、ターミナルスクリプトが登録不要・ログイン不要・APIキー不要でリアルタイム公開データを直接読み取れるようにし、MCP、汎用Skill、プレーンテキストの `.md` に対応しています | `22` キー不要の読み取り専用MCPツール（コア評価・価格比較 `15` 項目 + AI起業リソース `7` 項目） | [AIアシスタント連携](https://mozhenzhen.com/ja/ai-assistant) |
 
 ---
@@ -73,7 +75,7 @@
 
 | プロジェクト / エンドポイント | 位置づけと主な内容 | 形態と更新頻度 |
 | --- | --- | --- |
-| **[`mozhenzhen/ai-pricing-and-free-quota`](https://github.com/mozhenzhen/ai-pricing-and-free-quota)** | 毎日自動同期される公開データテーブルです。`141` の販売中コーディングプラン、`124` の公式無料枠、`102` の無料リレー、`30` のエクイティ不要起業向けクラウド枠、`1,900+` の公式サブスク地域別価格および検証統計を含みます | Python · 毎日定期同期 |
+| **[`mozhenzhen/ai-pricing-and-free-quota`](https://github.com/mozhenzhen/ai-pricing-and-free-quota)** | [毎日更新のデータ表](https://github.com/mozhenzhen/ai-pricing-and-free-quota/tree/main/data) | Python · 毎日定期同期 |
 | **[`mozhenzhen/mozhenzhen-skill`](https://github.com/mozhenzhen/mozhenzhen-skill)** | 公式汎用 Agent Skill（`SKILL.md`）および `22` 個のキー不要読み取り専用 MCP ツールの完全な解説で、Claude Code、Cursor、Codex などのクライアントに対応しています | Agent Skill · MCP ガイド |
 | **[`mozhenzhen/mozhenzhen-cli`](https://github.com/mozhenzhen/mozhenzhen-cli)** | 軽量かつ依存関係ゼロのコマンドライン検証ツールです。ターミナル上でAPIプロバイダーとモデルの真偽を直接確認でき、ローカル開発設定の読み込みにも対応しています | Node.js >= 18 · CLI |
 | **[`https://mozhenzhen.com/api/mzz/mcp`](https://mozhenzhen.com/ja/ai-assistant)** | リモートの読み取り専用 Streamable HTTP MCP サーバーエンドポイントです。ログイン不要・APIキー不要で、AIアシスタントが必要に応じて `22` 個のリアルタイム公開クエリツールを呼び出せます | Streamable HTTP · リアルタイム |

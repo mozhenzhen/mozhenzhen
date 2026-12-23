@@ -49,11 +49,13 @@
 
 ## Kemampuan inti
 
-| Bidang kemampuan | Masalah yang diselesaikan | Cakupan real-time | Akses online |
+[Tabel yang diperbarui setiap hari](https://github.com/mozhenzhen/ai-pricing-and-free-quota/tree/main/data)
+
+| Bidang kemampuan | Masalah yang diselesaikan | Data per · 2026-12-23 | Akses online |
 | --- | --- | --- | --- |
 | **Uji keaslian model** | Verifikasi sebelum membeli apakah Penyedia API pihak ketiga benar-benar asli: melakukan perbandingan multi-round independent sampling berbasis sampel baseline resmi, dengan kesimpulan yang secara jelas membedakan «identitas cocok», «identitas tidak cocok», dan «tidak dapat disimpulkan», disertai uji kemampuan intuitif «Gambar Seekor Pelikan» | `1,300+` profil model publik · `10,900+` profil Penyedia API | [Uji keaslian online](https://mozhenzhen.com/id/verify) · [Gambar Seekor Pelikan](https://mozhenzhen.com/id/pelican) |
-| **Perbandingan harga lintas kanal** | Membandingkan secara horizontal harga satuan aktual Penyedia API, kelipatan harga resmi paket pemrograman AI personal dengan konversi cache 95%, serta selisih harga Langganan resmi global antar wilayah dan kanal toko | `141` paket yang dijual · `1,900+` harga wilayah Langganan resmi (`26` produk / `163` negara dan wilayah) | [Perbandingan paket](https://mozhenzhen.com/id/plans) · [Perbandingan Langganan resmi](https://mozhenzhen.com/id/ai-accounts/official-prices) |
-| **Kuota gratis dan sumber daya startup** | Memverifikasi secara berkelanjutan kuota gratis resmi dari vendor utama, Relay gratis komunitas yang aktif, paket dukungan startup AI tanpa ekuitas dan komputasi awan, serta mengindeks Aplikasi AI open source dan komersial | `124` kuota gratis resmi · `102` Relay gratis · `30` kuota cloud startup · `6,900+` Aplikasi AI | [Kuota AI Gratis Harian](https://mozhenzhen.com/id/wool) · [Dukungan Startup AI](https://mozhenzhen.com/id/startup) · [Perpustakaan Aplikasi AI](https://mozhenzhen.com/id/software) |
+| **Perbandingan harga lintas kanal** | Membandingkan secara horizontal harga satuan aktual Penyedia API, kelipatan harga resmi paket pemrograman AI personal dengan konversi cache 95%, serta selisih harga Langganan resmi global antar wilayah dan kanal toko | `143` paket yang dijual · `1,900+` harga wilayah Langganan resmi (`26` produk / `162` negara dan wilayah) | [Perbandingan paket](https://mozhenzhen.com/id/plans) · [Perbandingan Langganan resmi](https://mozhenzhen.com/id/ai-accounts/official-prices) |
+| **Kuota gratis dan sumber daya startup** | Memverifikasi secara berkelanjutan kuota gratis resmi dari vendor utama, Relay gratis komunitas yang aktif, paket dukungan startup AI tanpa ekuitas dan komputasi awan, serta mengindeks Aplikasi AI open source dan komersial | `124` kuota gratis resmi · `103` Relay gratis · `30` kuota cloud startup · `6,900+` Aplikasi AI | [Kuota AI Gratis Harian](https://mozhenzhen.com/id/wool) · [Dukungan Startup AI](https://mozhenzhen.com/id/startup) · [Perpustakaan Aplikasi AI](https://mozhenzhen.com/id/software) |
 | **Antarmuka terbuka untuk developer** | Memungkinkan Asisten AI chat, asisten pemrograman, dan skrip terminal membaca data publik real-time secara langsung tanpa registrasi, tanpa login, dan tanpa API Key, mendukung MCP, Skill universal, serta teks biasa `.md` | `22` alat MCP read-only tanpa kunci (`15` inti evaluasi & perbandingan harga + `7` sumber daya Startup AI) | [Integrasi Asisten AI](https://mozhenzhen.com/id/ai-assistant) |
 
 ---
@@ -73,7 +75,7 @@
 
 | Proyek / Endpoint | Posisi dan konten inti | Bentuk dan frekuensi pembaruan |
 | --- | --- | --- |
-| **[`mozhenzhen/ai-pricing-and-free-quota`](https://github.com/mozhenzhen/ai-pricing-and-free-quota)** | Tabel data publik yang disinkronkan otomatis setiap hari, mencakup `141` paket pemrograman yang dijual, `124` kuota gratis resmi, `102` Relay gratis, `30` kuota cloud startup tanpa ekuitas, `1,900+` harga wilayah Langganan resmi, dan statistik uji keaslian | Python · sinkronisasi terjadwal harian |
+| **[`mozhenzhen/ai-pricing-and-free-quota`](https://github.com/mozhenzhen/ai-pricing-and-free-quota)** | [Tabel yang diperbarui setiap hari](https://github.com/mozhenzhen/ai-pricing-and-free-quota/tree/main/data) | Python · sinkronisasi terjadwal harian |
 | **[`mozhenzhen/mozhenzhen-skill`](https://github.com/mozhenzhen/mozhenzhen-skill)** | Agent Skill universal resmi (`SKILL.md`) dan dokumentasi lengkap `22` alat MCP read-only tanpa kunci, kompatibel dengan klien seperti Claude Code, Cursor, dan Codex | Agent Skill · Panduan MCP |
 | **[`mozhenzhen/mozhenzhen-cli`](https://github.com/mozhenzhen/mozhenzhen-cli)** | Alat uji keaslian CLI ringan tanpa dependensi, memeriksa keaslian Penyedia API dan model langsung di terminal, mendukung pembacaan konfigurasi pengembangan lokal | Node.js >= 18 · CLI |
 | **[`https://mozhenzhen.com/api/mzz/mcp`](https://mozhenzhen.com/id/ai-assistant)** | Endpoint layanan MCP Streamable HTTP read-only jarak jauh, tanpa login dan tanpa API Key, mendukung Asisten AI memanggil `22` alat kueri publik real-time sesuai kebutuhan | Streamable HTTP · real-time |
